@@ -1,0 +1,6 @@
+[server]
+maxUploadSize = 2500
+maxMessageSize = 2500
+[theme]
+primaryColor = "#00ADB5"
+font = "sans serif"
